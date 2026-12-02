@@ -329,6 +329,30 @@
       font-family: 'Nunito', sans-serif;
     }
 
+    .horario-doble {
+      display: flex;
+      justify-content: center;
+      gap: 1.6rem;
+      margin-top: 0.4rem;
+    }
+
+    .horario-doble > div + div {
+      border-left: 1px solid #00c2d433;
+      padding-left: 1.6rem;
+    }
+
+    .horario-etiqueta {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #7fe8f2;
+      opacity: 0.85;
+      margin-bottom: 0.15rem;
+    }
+
+    .horario-doble .horario-hora {
+      font-size: 1.35rem;
+    }
+
     /* ── FORMULARIO ── */
     #registro {
       background: radial-gradient(ellipse at 50% 100%, #0077a822 0%, transparent 60%), var(--dark);
@@ -514,7 +538,16 @@
         <div class="horario-icon">🙌</div>
         <div class="horario-nombre">Fiesta Principal</div>
         <div class="horario-dia">Domingo</div>
-        <div class="horario-hora">11:00 hrs.</div>
+        <div class="horario-doble">
+          <div>
+            <div class="horario-etiqueta">1ª Celebración</div>
+            <div class="horario-hora">10:00 hrs.</div>
+          </div>
+          <div>
+            <div class="horario-etiqueta">2ª Celebración</div>
+            <div class="horario-hora">12:30 hrs.</div>
+          </div>
+        </div>
       </div>
 
       <div class="horario-card reveal">
